@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0E1017"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DIAMOND ROW - МӘЗІР"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <!-- Lecture 3: EditText & TextView -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ойыншы аты (Player Name):"
+            android:textColor="#A0A8C0"
+            android:textSize="14sp"/>
+
+        <EditText
+            android:id="@+id/editPlayerName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Атыңызды енгізіңіз..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#505870"
+            android:background="#1C2030"
+            android:paddingHorizontal="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Lecture 4: CheckBox & ToggleButton -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <CheckBox
+                android:id="@+id/checkSound"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Дыбыс (Sound)"
+                android:textColor="#FFFFFF"
+                android:checked="true"/>
+
+            <ToggleButton
+                android:id="@+id/toggleMode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textOn="Уақытпен (Timed)"
+                android:textOff="Классикалық (Classic)"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+
+        <!-- Lecture 4: RadioGroup & RadioButton -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Қиындық деңгейі (Difficulty):"
+            android:textColor="#A0A8C0"
+            android:textSize="14sp"/>
+
+        <RadioGroup
+            android:id="@+id/radioGroupDifficulty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <RadioButton
+                android:id="@+id/radioEasy"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Оңай"
+                android:textColor="#FFFFFF"
+                android:checked="true"/>
+
+            <RadioButton
+                android:id="@+id/radioMedium"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Орташа"
+                android:textColor="#FFFFFF"/>
+
+            <RadioButton
+                android:id="@+id/radioHard"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Қиын"
+                android:textColor="#FFFFFF"/>
+        </RadioGroup>
+
+        <!-- Lecture 4: SeekBar -->
+        <TextView
+            android:id="@+id/textVolumeLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Музыка дыбысы: 50%"
+            android:textColor="#A0A8C0"
+            android:textSize="14sp"/>
+
+        <SeekBar
+            android:id="@+id/seekBarVolume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Lecture 4 & 8: DatePicker & TimePicker Triggers -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <Button
+                android:id="@+id/btnPickDate"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Күнді таңдау"
+                android:backgroundTint="#2C3450"
+                android:textColor="#FFFFFF"
+                android:layout_marginRight="6dp"/>
+
+            <Button
+                android:id="@+id/btnPickTime"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Уақытты таңдау"
+                android:backgroundTint="#2C3450"
+                android:textColor="#FFFFFF"
+                android:layout_marginLeft="6dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textSelectedDateTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сеанс уақыты: Таңдалмаған"
+            android:textColor="#00E5FF"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Action Buttons -->
+        <Button
+            android:id="@+id/btnStartGame"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="ОЙЫНДЫ БАСТАУ (Start Game)"
+            android:backgroundTint="#228B22"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnLeaderboard"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Рекордтар кестесі (Leaderboard)"
+            android:backgroundTint="#3B4668"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Қосымша туралы (About / Dialog)"
+            android:backgroundTint="#3B4668"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>
